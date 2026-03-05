@@ -1,7 +1,0 @@
-User:
-admin
-Password:
-admin
-
-Si le pide agregar ip en azure, contacto con
-933994250 (Mauricio Choqueña)
