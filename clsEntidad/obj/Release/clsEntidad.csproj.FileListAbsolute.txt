@@ -1,0 +1,12 @@
+C:\final finakl\clsEntidad\bin\Release\clsEntidad.dll
+C:\final finakl\clsEntidad\bin\Release\clsEntidad.pdb
+C:\final finakl\clsEntidad\bin\Release\Newtonsoft.Json.dll
+C:\final finakl\clsEntidad\bin\Release\System.Drawing.Common.dll
+C:\final finakl\clsEntidad\bin\Release\Newtonsoft.Json.xml
+C:\final finakl\clsEntidad\bin\Release\System.Drawing.Common.pdb
+C:\final finakl\clsEntidad\bin\Release\System.Drawing.Common.xml
+C:\final finakl\clsEntidad\obj\Release\clsEntidad.csproj.AssemblyReference.cache
+C:\final finakl\clsEntidad\obj\Release\clsEntidad.csproj.CoreCompileInputs.cache
+C:\final finakl\clsEntidad\obj\Release\clsEntidad.csproj.Up2Date
+C:\final finakl\clsEntidad\obj\Release\clsEntidad.dll
+C:\final finakl\clsEntidad\obj\Release\clsEntidad.pdb

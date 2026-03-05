@@ -1,0 +1,16 @@
+C:\final finakl\clsDatos\bin\Release\clsDatos.dll
+C:\final finakl\clsDatos\bin\Release\clsDatos.pdb
+C:\final finakl\clsDatos\bin\Release\clsEntidad.dll
+C:\final finakl\clsDatos\bin\Release\Newtonsoft.Json.dll
+C:\final finakl\clsDatos\bin\Release\System.Data.SqlClient.dll
+C:\final finakl\clsDatos\bin\Release\System.Drawing.Common.dll
+C:\final finakl\clsDatos\bin\Release\clsEntidad.pdb
+C:\final finakl\clsDatos\bin\Release\Newtonsoft.Json.xml
+C:\final finakl\clsDatos\bin\Release\System.Data.SqlClient.xml
+C:\final finakl\clsDatos\bin\Release\System.Drawing.Common.pdb
+C:\final finakl\clsDatos\bin\Release\System.Drawing.Common.xml
+C:\final finakl\clsDatos\obj\Release\clsDatos.csproj.AssemblyReference.cache
+C:\final finakl\clsDatos\obj\Release\clsDatos.csproj.CoreCompileInputs.cache
+C:\final finakl\clsDatos\obj\Release\clsDatos.csproj.Up2Date
+C:\final finakl\clsDatos\obj\Release\clsDatos.dll
+C:\final finakl\clsDatos\obj\Release\clsDatos.pdb

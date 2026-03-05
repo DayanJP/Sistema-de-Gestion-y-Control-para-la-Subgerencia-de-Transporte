@@ -1,0 +1,267 @@
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\ProyectoZZZ\clsDatos\obj\Debug\clsDatos.pdb
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+D:\Trabajo Final\Proyecto_PGII\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+D:\PROGRAMACION_II-2025\PROYECTO_III\PRUEBA_01\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\oño2\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\oño2\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\oño2\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\oño2\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\oño2\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\oño2\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+D:\Proyecto xd\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+D:\Proyecto xd\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+D:\Proyecto xd\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+D:\Proyecto xd\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+D:\Proyecto xd\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+D:\Proyecto xd\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Proyecto\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Proyecto\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Proyecto\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Proyecto\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Proyecto\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Proyecto\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\PROYECTO_FINAL_PROGRAMACION\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+D:\Proyecto Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\Morni\Downloads\PROYECTO GIT\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Nueva carpeta (2)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\Nueva carpeta (9)\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO CLONADO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\clsDatos.dll
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\clsDatos.pdb
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\clsEntidad.dll
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Proyecto_PGII-master\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Proyecto_PGII-master\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Proyecto_PGII-master\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Proyecto_PGII-master\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Proyecto_PGII-master\clsDatos\obj\Debug\clsDatos.dll
+C:\Proyecto_PGII-master\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\Morni\Downloads\PROYECTO FIN\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+D:\Final 2.0\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+D:\Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+D:\Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+D:\Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+D:\Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+D:\Final 2.0\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\HP\Downloads\PROYECTO\Proyecto_PGII\clsDatos\obj\Debug\clsDatos.pdb
+C:\final finakl\clsDatos\bin\Debug\clsDatos.dll
+C:\final finakl\clsDatos\bin\Debug\clsDatos.pdb
+C:\final finakl\clsDatos\bin\Debug\clsEntidad.dll
+C:\final finakl\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\final finakl\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\final finakl\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\final finakl\clsDatos\bin\Debug\clsEntidad.pdb
+C:\final finakl\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\final finakl\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\final finakl\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\final finakl\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\final finakl\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\final finakl\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\final finakl\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\final finakl\clsDatos\obj\Debug\clsDatos.dll
+C:\final finakl\clsDatos\obj\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\clsDatos.pdb
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\clsEntidad.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\System.Data.SqlClient.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\System.Drawing.Common.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\clsEntidad.pdb
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\System.Data.SqlClient.xml
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\System.Drawing.Common.pdb
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\bin\Debug\System.Drawing.Common.xml
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\obj\Debug\clsDatos.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\obj\Debug\clsDatos.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\obj\Debug\clsDatos.csproj.Up2Date
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\obj\Debug\clsDatos.dll
+C:\Users\LENOVO\Downloads\progra_ii\clsDatos\obj\Debug\clsDatos.pdb

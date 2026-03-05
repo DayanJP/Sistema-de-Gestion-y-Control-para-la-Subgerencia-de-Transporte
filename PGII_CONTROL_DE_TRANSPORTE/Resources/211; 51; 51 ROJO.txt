@@ -1,0 +1,255 @@
+211; 51; 51 
+ROJO
+36; 46; 73 
+AZUL
+255; 248; 228 
+BEIGE
+255; 206; 58 
+AMARRILLO
+
+
+34; 49; 72
+AZUL OSCURO
+47; 72; 109
+AZUL MAGENTA
+243; 234; 224
+BEIGE GRIS
+210; 199; 184
+BEIGE OSCURO
+
+
+
+FloralWhite
+Black
+Gold
+Black
+
+
+
+
+pnlinicio
+lblinicio
+pic1
+pnl
+pnlinicio.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblinicio.ForeColor = System.Drawing.Color.Black;
+
+lblinicio.ForeColor = System.Drawing.Color.White;
+pnlinicio.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+
+lbl
+pnlinicio.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblinicio.ForeColor = System.Drawing.Color.Black;
+
+lblinicio.ForeColor = System.Drawing.Color.White;
+pnlinicio.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+
+
+
+pnlconductores
+lblconductores
+pic2
+pnl
+pnlconductor.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblconductores.ForeColor = System.Drawing.Color.Black;
+
+lblconductores.ForeColor = System.Drawing.Color.White;
+pnlconductor.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+
+lbl
+pnlconductor.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblconductores.ForeColor = System.Drawing.Color.Black;
+
+pnlconductor.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblconductores.ForeColor = System.Drawing.Color.White;
+
+
+
+
+pnlvehiculos
+lblvehiculos
+pic3
+pnl
+pnlvehiculo.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblvehiculos.ForeColor = System.Drawing.Color.Black;
+
+pnlvehiculos.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblvehiculos.ForeColor = System.Drawing.Color.White;
+
+lbl
+pnlvehiculo.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblvehiculos.ForeColor = System.Drawing.Color.Black;
+
+pnlvehiculo.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblvehiculos.ForeColor = System.Drawing.Color.White;
+
+
+
+pnlmultas
+lblmultas
+pic4
+pnl
+pnlmultas.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblmultas.ForeColor = System.Drawing.Color.Black;
+
+pnlmultas.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblmultas.ForeColor = System.Drawing.Color.White;
+lbl
+pnlmultas.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblmultas.ForeColor = System.Drawing.Color.Black;
+
+pnlmultas.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblmultas.ForeColor = System.Drawing.Color.White;
+
+
+
+
+pnloperativos
+lbloperativos
+pic5
+pnl
+pnloperativos.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lbloperativos.ForeColor = System.Drawing.Color.Black;
+
+pnloperativos.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lbloperativos.ForeColor = System.Drawing.Color.White;
+lbl
+pnloperativos.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lbloperativos.ForeColor = System.Drawing.Color.Black;
+
+pnloperativos.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lbloperativos.ForeColor = System.Drawing.Color.White;
+
+
+
+
+pnlreportes
+lblreportes
+pic6
+pnl
+pnlreportes.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblreportes.ForeColor = System.Drawing.Color.Black;
+
+pnlreportes.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblreportes.ForeColor = System.Drawing.Color.White;
+
+lbl
+pnlreportes.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblreportes.ForeColor = System.Drawing.Color.Black;
+
+pnlreportes.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblreportes.ForeColor = System.Drawing.Color.White;
+
+
+pnlinspectores
+lblinspectores
+pic7
+pnl
+pnlinspectores.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblinspectores.ForeColor = System.Drawing.Color.Black;
+
+pnlinspectores.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblinspectores.ForeColor = System.Drawing.Color.White;
+
+
+
+lbl
+pnlinspectores.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblinspectores.ForeColor = System.Drawing.Color.White;
+
+pnlinspectores.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblinspectores.ForeColor = System.Drawing.Color.Black;
+
+
+pnlcerrar
+lblcerrar
+pic8
+pnl
+pnlcerrar.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblcerrar.ForeColor = System.Drawing.Color.Black;
+
+pnlcerrar.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblcerrar.ForeColor = System.Drawing.Color.White;
+
+lbl
+pnlcerrar.BackColor = System.Drawing.Color.FromArgb(252, 205, 74);
+lblcerrar.ForeColor = System.Drawing.Color.Black;
+
+pnlcerrar.BackColor = System.Drawing.Color.FromArgb(36, 46, 73);
+lblcerrar.ForeColor = System.Drawing.Color.White;
+
+picsoporte
+
+lbl
+lblsoporte.ForeColor = System.Drawing.Color.Black;
+
+lblsoporte.ForeColor = System.Drawing.Color.White;
+
+
+
+
+btnagregar
+btnagregar.BackColor = Color.FromArgb(36, 46, 73);
+btnagregar.ForeColor = Color.White;
+
+btnagregar.BackColor = Color.FromArgb(252, 205, 74);
+btnagregar.ForeColor = Color.Black;
+
+btneditar
+btneditar.BackColor = Color.FromArgb(36, 46, 73);
+btneditar.ForeColor = Color.White;
+
+btneditar.BackColor = Color.FromArgb(252, 205, 74);
+btneditar.ForeColor = Color.Black;
+
+
+
+
+
+
+this.WindowState = FormWindowState.Maximized;
+dgvVehiculos.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+pnlinterfaz.Dock = DockStyle.Left;
+pnltop.Dock = DockStyle.Top;
+pnlfondo.Dock = DockStyle.Fill;
+pnlregistro.Dock = DockStyle.Right;
+
+this.DoubleBuffered = true;
+this.SetStyle(ControlStyles.OptimizedDoubleBuffer, true);
+this.UpdateStyles();
+CargarVehiculos();
+AjustarAlturaDGV();
+
+
+
+private void AjustarAlturaDGV()
+{
+    int alturaCabecera = dgvVehiculos.ColumnHeadersHeight;
+    int alturaFilas = 0;
+
+    foreach (DataGridViewRow fila in dgvVehiculos.Rows)
+    {
+        if (fila.IsNewRow) continue;
+        alturaFilas += fila.Height;
+    }
+
+    int alturaTotal = alturaCabecera + alturaFilas + 2;
+    int alturaMaxima = 300;
+
+    dgvVehiculos.Height = Math.Min(alturaTotal, alturaMaxima);
+}
+
+
+
+private void CargarVehiculos()
+{
+    try
+    {
+        DataTable dt = vehiculoCN.mtdObtenerVehiculos();
+        dgvVehiculos.DataSource = dt;
+    }
+    catch (Exception ex)
+    {
+        MessageBox.Show("Error al cargar los vehículos: " + ex.Message);
+    }
+}
